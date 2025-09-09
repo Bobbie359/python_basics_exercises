@@ -1,0 +1,2 @@
+# python_basics_exercises
+softuni_exercises
